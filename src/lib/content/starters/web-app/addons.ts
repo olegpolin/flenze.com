@@ -14,7 +14,7 @@ export const addons: AddonMeta[] = [
     name: 'Cloudflare Workers',
     accent: 'yellow',
     description:
-      'adapter-cloudflare, a Wrangler config, and GitHub Actions that deploy on every push to main and give each pull request its own preview.',
+      'adapter-cloudflare, a typed Cloudflare config, and GitHub Actions that deploy on every push to main and give each pull request its own preview.',
     pieces: ['cloudflare-workers']
   },
   {
