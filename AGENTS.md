@@ -23,10 +23,10 @@ Most of this tech stack had a recent major version, so your training data is lik
 
 ## Deployment
 
-The site runs on Cloudflare Workers through adapter-cloudflare, configured in `wrangler.jsonc`. Two workflows in `.github/workflows/` do the deploying:
+The site runs on Cloudflare Workers through adapter-cloudflare, configured in `cloudflare.config.ts`. Two workflows in `.github/workflows/` do the deploying with the Cloudflare CLI, `cf`, which also runs the build:
 
 - `deploy-production.yml` deploys to production on every push to `main`.
-- `deploy-preview.yml` gives every pull request its own Workers Preview named `pr-<number>`, shown on the pull request as a deployment. Nothing deletes previews: Cloudflare drops the least recently deployed one when the Worker reaches its limit.
+- `deploy-preview.yml` gives every pull request its own Workers Preview named `pr-<number>`, shown on the pull request as a deployment through a GitHub environment of the same name. Nothing deletes previews: Cloudflare drops the least recently deployed one when the Worker reaches its limit.
 
 ## Content
 
