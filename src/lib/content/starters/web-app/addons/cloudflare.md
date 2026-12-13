@@ -6,7 +6,7 @@
    export default defineConfig({
      worker: {
        name: '<name>',
-       compatibilityDate: '2026-11-19',
+       compatibilityDate: '2026-12-10',
        observability: { enabled: true }
      }
    });
